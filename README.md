@@ -17,8 +17,6 @@ For me, software development is not just about writing code. It's about solving 
 - 🐳 Interested in **Docker, self-hosting and DevOps**.
 - 🤖 Exploring **AI-powered development tools** to improve productivity.
 - 📚 Always learning, experimenting and improving.
-- 🎯 I believe in writing **clean, maintainable and scalable code**.
-- 📍 Based in Zaragoza, Spain 🇪🇸.
 
 ### 🛠️ Tech Stack
 
@@ -56,9 +54,7 @@ For me, software development is not just about writing code. It's about solving 
 
 - 🧩 I enjoy understanding how things work under the hood.
 - 🛠️ I love building side projects and experimenting with new ideas.
-- 🏠 Self-hosting enthusiast with a Raspberry Pi home server.
 - 🚀 Always looking for better ways to develop software.
-- ☕ Powered
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=clanceta&show_icons=true&include_all_commits=true&theme=dracula)](https://github-stats-extended.vercel.app/api?username=clanceta&show_icons=true&include_all_commits=true&theme=dracula)
 
