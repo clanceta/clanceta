@@ -14,7 +14,7 @@ For me, software development is not just about writing code. It's about solving 
 - 💻 Full Stack Developer focused on **Angular, .NET and TypeScript**.
 - 🏗️ Passionate about **Clean Architecture, SOLID principles and API design**.
 - 🔧 Experienced in building **REST APIs, backend services and modern web applications**.
-- 🐳 Interested in **Docker, self-hosting and**evOps**.
+- 🐳 Interested in **Docker, self-hosting and DevOps**.
 - 🤖 Exploring **AI-powered development tools** to improve productivity.
 - 📚 Always learning, experimenting and improving.
 - 🎯 I believe in writing **clean, maintainable and scalable code**.
